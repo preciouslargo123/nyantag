@@ -1,0 +1,47 @@
+[server]
+maxUploadSize = 50
+headless = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#F7731C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F1EF"
+textColor = "#2A1410"
+linkColor = "#C2560F"
+borderColor = "#EAE4E0"
+baseRadius = "0.9rem"
+font = "Nunito, system-ui, sans-serif"
+headingFont = "Nunito, system-ui, sans-serif"
+baseFontSize = 16
+
+[[theme.fontFaces]]
+family = "Nunito"
+url = "app/static/fonts/nunito-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Nunito"
+url = "app/static/fonts/nunito-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Nunito"
+url = "app/static/fonts/nunito-latin-800-normal.woff2"
+weight = 800
+
+[[theme.fontFaces]]
+family = "Lilita One"
+url = "app/static/fonts/lilita-one-latin-400-normal.woff2"
+weight = 400
+
+[theme.sidebar]
+backgroundColor = "#FFF8F1"
+secondaryBackgroundColor = "#FBEBDD"
+textColor = "#5E4038"
+borderColor = "#FFF8F1"
+primaryColor = "#F7731C"

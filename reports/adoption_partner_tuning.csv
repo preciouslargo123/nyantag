@@ -1,0 +1,21 @@
+model,settings,untuned,cv_log_loss
+logistic regression,C=0.001,False,1.4157248941061846
+logistic regression,C=0.003,False,1.4094180778198673
+logistic regression,C=0.01,False,1.4136343353568672
+logistic regression,C=0.03,False,1.4225410132835958
+logistic regression,C=0.1,False,1.4340693845310188
+logistic regression,C=0.3,False,1.4433108667692136
+logistic regression,C=0.5,True,1.4466114277812412
+logistic regression,C=1,False,1.4496817675851283
+logistic regression,C=3,False,1.4538572296847063
+CatBoost,"learning_rate=0.03, depth=6, l2_leaf_reg=3, random_strength=1, bagging_temperature=1",True,1.3671910336025666
+CatBoost,"learning_rate=0.08, depth=4, l2_leaf_reg=1, random_strength=2, bagging_temperature=0.5",False,1.3703305723224244
+CatBoost,"learning_rate=0.03, depth=5, l2_leaf_reg=3, random_strength=2, bagging_temperature=0",False,1.3682259585203875
+CatBoost,"learning_rate=0.08, depth=8, l2_leaf_reg=1, random_strength=2, bagging_temperature=0.5",False,1.3784440790125339
+CatBoost,"learning_rate=0.03, depth=4, l2_leaf_reg=1, random_strength=0.5, bagging_temperature=0",False,1.364542955949323
+CatBoost,"learning_rate=0.08, depth=8, l2_leaf_reg=1, random_strength=2, bagging_temperature=0",False,1.378850538929966
+CatBoost,"learning_rate=0.08, depth=8, l2_leaf_reg=10, random_strength=0.5, bagging_temperature=0.5",False,1.3767178411723782
+CatBoost,"learning_rate=0.08, depth=6, l2_leaf_reg=1, random_strength=0.5, bagging_temperature=1",False,1.3773928767703947
+CatBoost,"learning_rate=0.05, depth=6, l2_leaf_reg=5, random_strength=0.5, bagging_temperature=0",False,1.3664553387614875
+CatBoost,"learning_rate=0.05, depth=4, l2_leaf_reg=1, random_strength=1, bagging_temperature=0",False,1.3678190848558862
+CatBoost,"learning_rate=0.05, depth=6, l2_leaf_reg=5, random_strength=0.5, bagging_temperature=1",False,1.3687309579407732

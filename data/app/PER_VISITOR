@@ -1,0 +1,1 @@
+Each visitor gets a private copy of listings.db (see app/storage.py).
